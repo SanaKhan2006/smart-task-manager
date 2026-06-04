@@ -111,13 +111,7 @@ export default function FeedbackForm() {
         )}
       </div>
 
-      {/* Instructions box */}
-      <div className="border border-yellow-500/20 rounded-lg p-4 bg-yellow-500/5 space-y-1">
-        <p className="text-yellow-400 text-xs uppercase tracking-widest font-bold">Setup Required</p>
-        <p className="text-gray-400 text-xs">1. Create a Google Sheet with columns: Timestamp, Name, Email, Rating, Message</p>
-        <p className="text-gray-400 text-xs">2. Go to Extensions → Apps Script → paste the script from <code className="text-yellow-300">google-apps-script/Code.gs</code></p>
-        <p className="text-gray-400 text-xs">3. Deploy as Web App → Copy URL → replace APPS_SCRIPT_URL in this file</p>
-      </div>
+      
     </div>
   );
 }

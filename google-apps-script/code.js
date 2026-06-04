@@ -11,7 +11,7 @@
 // ============================================================
 
 const SHEET_NAME = "Feedback";
-const NOTIFY_EMAIL = "your@email.com"; // <-- Change this to your email
+const NOTIFY_EMAIL = "sanakhan272006@gmail.com"; // <-- Change this to your email
 
 function doPost(e) {
   try {
