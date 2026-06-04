@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+echo serviceAccountKey.json >> .gitignore
+echo serviceAccountKey.json.json >> .gitignore
